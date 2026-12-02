@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Athul Krishna J — AI Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Athul Krishna J, AI Full Stack Developer specializing in Python, Django, React.js, NLP, and Generative AI." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Three.js Import Map -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Ambient Violet Glow Orbs -->
+  <div class="ambient-glow glow-top-left" aria-hidden="true"></div>
+  <div class="ambient-glow glow-mid-right" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom-left" aria-hidden="true"></div>
+
+  <!-- Minimal Top Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="#hero" class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>ATHUL<span class="accent"></span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Journey</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#techstack" class="nav-link">Techstack</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="mailto:athulkrishna0598@gmail.com" class="nav-cta">Hire Me</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Fixed Left-Side Social Rail -->
+  <aside class="social-rail" aria-label="Social Links">
+    <a href="https://www.linkedin.com/in/athul-krishnaj2004" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+        <rect x="2" y="9" width="4" height="12"></rect>
+        <circle cx="4" cy="4" r="2"></circle>
+      </svg>
+    </a>
+    <a href="mailto:athulkrishna0598@gmail.com" aria-label="Email" title="athulkrishna0598@gmail.com">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+      </svg>
+    </a>
+    <a href="#work" aria-label="Projects" title="View Projects">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="16 18 22 12 16 6"></polyline>
+        <polyline points="8 6 2 12 8 18"></polyline>
+      </svg>
+    </a>
+    <div class="rail-line"></div>
+  </aside>
+
+  <main>
+    <!-- HERO & ABOUT SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Kerala, India • Open to Opportunities</span>
+          </div>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name" id="heroName">Athul Krishna J</h1>
+          <h2 class="hero-role">
+            <span class="gradient-text" id="heroRole">AI Full Stack Developer</span>
+          </h2>
+          <p class="hero-bio" id="heroBio"></p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">Explore Work</a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-num">06+</span>
+              <span class="metric-label">AI & Full-Stack Projects</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num">09</span>
+              <span class="metric-label">Verified Certifications</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num">2026</span>
+              <span class="metric-label">BCA Cloud, AI & DevOps</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Hero Canvas -->
+        <div class="hero-visual reveal">
+          <div class="canvas-wrapper" id="heroCanvasContainer">
+            <canvas id="hero3dCanvas"></canvas>
+            <!-- Graceful WebGL Fallback -->
+            <div class="webgl-fallback" id="heroFallback" hidden>
+              <div class="fallback-core">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="core-orb"></div>
+              </div>
+            </div>
+            <span class="canvas-hint">Drag or move cursor to interact</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT HIGHLIGHTS -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // PROFILE</span>
+          <h2 class="section-title">Engineering Intelligence Into Web Architecture</h2>
+        </div>
+
+        <div class="about-cards reveal">
+          <article class="glass-card about-card">
+            <div class="card-icon">⚡</div>
+            <h3>Full-Stack Architecture</h3>
+            <p>Designing scalable web applications using Python, Django, React.js, REST APIs, and relational MySQL schemas with clean MVC structure.</p>
+          </article>
+          <article class="glass-card about-card">
+            <div class="card-icon">🧠</div>
+            <h3>Applied AI & NLP</h3>
+            <p>Building text classification pipelines, sentiment & emotion analytics, deep learning models, and automated algorithmic trading workflows.</p>
+          </article>
+          <article class="glass-card about-card">
+            <div class="card-icon">☁️</div>
+            <h3>Cloud & IoT Systems</h3>
+            <p>Rooted in Cloud Computing, DevOps principles, and real-time sensor integrations for smart occupancy and hazard monitoring systems.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE, EDUCATION & CERTIFICATIONS -->
+    <section id="experience" class="section journey-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // CREDENTIALS</span>
+          <h2 class="section-title">Experience, Education & Certifications</h2>
+        </div>
+
+        <div class="tabs-nav reveal" role="tablist" aria-label="Credentials Tabs">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="experienceTab">Experience & Training</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="educationTab">Education</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="certificationsTab">Certifications (09)</button>
+        </div>
+
+        <div class="tabs-content reveal">
+          <div class="tab-panel active" id="experienceTab" role="tabpanel">
+            <div class="timeline" id="experienceList"></div>
+          </div>
+
+          <div class="tab-panel" id="educationTab" role="tabpanel" hidden>
+            <div class="timeline" id="educationList"></div>
+          </div>
+
+          <div class="tab-panel" id="certificationsTab" role="tabpanel" hidden>
+            <div class="cert-grid" id="certificationsList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MY WORK (NUMBERED PROJECTS 01-06) -->
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-header work-header reveal">
+          <div>
+            <span class="section-tag">03 // MY WORK</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <div class="filter-bar" id="projectFilters" role="group" aria-label="Filter Projects">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="AI & NLP">AI & NLP</button>
+            <button class="filter-btn" data-filter="Full Stack">Full Stack</button>
+            <button class="filter-btn" data-filter="IoT">IoT</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- MY TECHSTACK (3D INTERACTIVE SPHERES + CATEGORIZED MATRIX) -->
+    <section id="techstack" class="section tech-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // MY TECHSTACK</span>
+          <h2 class="section-title">Tools, Frameworks & Core Competencies</h2>
+          <p class="section-subtitle">Interactive 3D skill nodes — drag to orbit or hover to inspect core technologies.</p>
+        </div>
+
+        <!-- 3D Tech Spheres Canvas -->
+        <div class="tech-3d-wrapper reveal" id="techCanvasContainer">
+          <canvas id="tech3dCanvas"></canvas>
+          <div class="tech-tooltip" id="techTooltip" hidden></div>
+        </div>
+
+        <!-- Structured Skill Matrix -->
+        <div class="skills-matrix reveal" id="skillsMatrix"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div class="contact-info">
+            <span class="section-tag">05 // CONNECT</span>
+            <h2 class="section-title">Let's Build Something Intelligent Together</h2>
+            <p class="contact-desc">
+              Available for AI Full Stack Developer roles, Python/Django backend systems, and generative AI integrations. Reach out directly via email or LinkedIn.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:athulkrishna0598@gmail.com" class="contact-card">
+                <span class="contact-card-label">Email</span>
+                <span class="contact-card-value">athulkrishna0598@gmail.com</span>
+              </a>
+              <a href="https://www.linkedin.com/in/athul-krishnaj2004" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <span class="contact-card-label">LinkedIn</span>
+                <span class="contact-card-value">linkedin.com/in/athul-krishnaj2004</span>
+              </a>
+              <div class="contact-card">
+                <span class="contact-card-label">Location</span>
+                <span class="contact-card-value">Kerala, India</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Enter your name" required />
+              <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+              <span class="error-msg" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="Project inquiry / Hiring opportunity" required />
+              <span class="error-msg" id="subjectError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about your project or role..." required></textarea>
+              <span class="error-msg" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Athul Krishna J. Engineered with Three.js & Modern Web Standards.</p>
+      <a href="#hero" class="back-to-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close Modal">✕</button>
+      <div class="modal-meta">
+        <span class="modal-number" id="modalNumber">01</span>
+        <span class="modal-year" id="modalYear">2026</span>
+        <span class="modal-category" id="modalCategory">AI & NLP</span>
+      </div>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-section">
+        <h4>Key Highlights & Architecture</h4>
+        <ul class="modal-highlights" id="modalHighlights"></ul>
+      </div>
+      <div class="modal-tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
